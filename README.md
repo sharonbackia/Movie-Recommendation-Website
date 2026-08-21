@@ -13,13 +13,18 @@ A machine learning-based web application that recommends movies based on user-se
 
 ## 🖼️ Application Preview
 
+### 🏠 Home Page
+
 <p align="center">
-  <img src="images/Image_1.jpeg" alt="Movie Recommendation Website" width="800">
+  <img src="images/Image_1.jpeg" alt="Movie Recommendation Website - Home Page" width="800">
 </p>
+
+### 🎬 Recommended Movies
 
 <p align="center">
   <img src="images/image_2.jpeg" alt="Movie Recommendation Results" width="800">
 </p>
+
 
 ## 🛠️ Technologies Used
 
