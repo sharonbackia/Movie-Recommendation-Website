@@ -14,11 +14,11 @@ A machine learning-based web application that recommends movies based on user-se
 ## 🖼️ Application Preview
 
 <p align="center">
-  <img src="images/image_1.png" alt="Movie Recommendation Website" width="800">
+  <img src="images/Image_1.jpeg" alt="Movie Recommendation Website" width="800">
 </p>
 
 <p align="center">
-  <img src="images/image_2.png" alt="Movie Recommendation Results" width="800">
+  <img src="images/Image_2.jpeg" alt="Movie Recommendation Results" width="800">
 </p>
 
 ## 🛠️ Technologies Used
